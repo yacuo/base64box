@@ -8,7 +8,7 @@
     "url": "git+https://github.com/yacuo/base64box.git",
     "directory": "packages/image-to-base64"
   },
-  "homepage": "https://github.com/yacuo/base64box/tree/main/packages/image-to-base64#readme",
+  "homepage": "https://base64box.com/image-to-base64/",
   "bugs": {
     "url": "https://github.com/yacuo/base64box/issues"
   },

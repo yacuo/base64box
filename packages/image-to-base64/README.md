@@ -1,5 +1,7 @@
 # @base64box/image-to-base64
 
+在线体验：[base64box.com/image-to-base64](https://base64box.com/image-to-base64/)
+
 把浏览器里的图片转成 Base64 / data URI，并返回宽高。
 
 ## 安装

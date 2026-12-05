@@ -1,5 +1,7 @@
 # @base64box/base64-to-image
 
+在线体验：[base64box.com/base64-to-image](https://base64box.com/base64-to-image/)
+
 把 Base64 或图片 data URI 还原成 Blob 和 object URL。
 
 ## 安装

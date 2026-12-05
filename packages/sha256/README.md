@@ -1,5 +1,7 @@
 # @base64box/sha256
 
+在线体验：[base64box.com/sha256-generator](https://base64box.com/sha256-generator/)
+
 零依赖、同步的纯 TypeScript SHA-256 实现。
 
 ## 安装

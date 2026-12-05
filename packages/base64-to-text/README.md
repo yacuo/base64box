@@ -1,5 +1,7 @@
 # @base64box/base64-to-text
 
+在线体验：[base64box.com/base64-to-text](https://base64box.com/base64-to-text/)
+
 把 Base64 解码为 UTF-8 文本。
 
 ## 安装

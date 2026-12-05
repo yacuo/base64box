@@ -8,7 +8,7 @@
     "url": "git+https://github.com/yacuo/base64box.git",
     "directory": "packages/md5"
   },
-  "homepage": "https://github.com/yacuo/base64box/tree/main/packages/md5#readme",
+  "homepage": "https://base64box.com/md5-hash-generator/",
   "bugs": {
     "url": "https://github.com/yacuo/base64box/issues"
   },

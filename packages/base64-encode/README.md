@@ -1,5 +1,7 @@
 # @base64box/base64-encode
 
+在线体验：[base64box.com/base64-encode](https://base64box.com/base64-encode/)
+
 零依赖 Base64 编码器，支持 URL-safe 字母表与去掉补位。
 
 ## 安装

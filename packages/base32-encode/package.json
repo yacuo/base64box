@@ -8,7 +8,7 @@
     "url": "git+https://github.com/yacuo/base64box.git",
     "directory": "packages/base32-encode"
   },
-  "homepage": "https://github.com/yacuo/base64box/tree/main/packages/base32-encode#readme",
+  "homepage": "https://base64box.com/base32-encode/",
   "bugs": {
     "url": "https://github.com/yacuo/base64box/issues"
   },

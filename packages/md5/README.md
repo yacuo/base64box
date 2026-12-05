@@ -1,5 +1,7 @@
 # @base64box/md5
 
+在线体验：[base64box.com/md5-hash-generator](https://base64box.com/md5-hash-generator/)
+
 零依赖、同步的纯 TypeScript MD5 实现。
 
 ## 安装

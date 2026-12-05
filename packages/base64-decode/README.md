@@ -1,5 +1,7 @@
 # @base64box/base64-decode
 
+在线体验：[base64box.com/base64-decode](https://base64box.com/base64-decode/)
+
 零依赖 Base64 解码器，返回原始字节。
 
 ## 安装

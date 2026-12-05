@@ -8,7 +8,7 @@
     "url": "git+https://github.com/yacuo/base64box.git",
     "directory": "packages/sha256"
   },
-  "homepage": "https://github.com/yacuo/base64box/tree/main/packages/sha256#readme",
+  "homepage": "https://base64box.com/sha256-generator/",
   "bugs": {
     "url": "https://github.com/yacuo/base64box/issues"
   },

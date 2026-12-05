@@ -3,14 +3,14 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Zero-dependency Base64 / Base32 / hash packages with an FSD demo.",
+  "description": "Production-grade, zero-dependency Base64 / Base32 / hash toolkit with an FSD demo site.",
   "license": "MIT",
   "author": "Base64Box",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/yacuo/base64box.git"
   },
-  "homepage": "https://github.com/yacuo/base64box#readme",
+  "homepage": "https://base64box.com/",
   "bugs": {
     "url": "https://github.com/yacuo/base64box/issues"
   },
@@ -20,7 +20,9 @@
     "md5",
     "sha256",
     "typescript",
-    "zero-dependency"
+    "zero-dependency",
+    "base64box",
+    "web-tools"
   ],
   "workspaces": [
     "packages/*",

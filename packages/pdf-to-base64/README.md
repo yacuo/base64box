@@ -1,5 +1,7 @@
 # @base64box/pdf-to-base64
 
+在线体验：[base64box.com/pdf-to-base64](https://base64box.com/pdf-to-base64/)
+
 把 PDF 文件转成 Base64 / data URI，并校验 PDF 文件头。
 
 ## 安装

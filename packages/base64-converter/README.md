@@ -1,5 +1,7 @@
 # @base64box/base64-converter
 
+在线体验：[base64box.com/base64-converter](https://base64box.com/base64-converter/)
+
 在标准 Base64 与 URL-safe Base64 之间转换，并可增删补位。
 
 ## 安装

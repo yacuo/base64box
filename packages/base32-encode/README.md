@@ -1,5 +1,7 @@
 # @base64box/base32-encode
 
+在线体验：[base64box.com/base32-encode](https://base64box.com/base32-encode/)
+
 零依赖 Base32（RFC 4648）编码器。
 
 ## 安装

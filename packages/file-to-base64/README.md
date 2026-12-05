@@ -1,5 +1,7 @@
 # @base64box/file-to-base64
 
+在线体验：[base64box.com/file-to-base64](https://base64box.com/file-to-base64/)
+
 把浏览器里的 `File` / `Blob` 转成 Base64 或 data URI。
 
 ## 安装

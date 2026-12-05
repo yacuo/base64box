@@ -1,5 +1,7 @@
 # @base64box/base32-decode
 
+在线体验：[base64box.com/base32-decode](https://base64box.com/base32-decode/)
+
 零依赖 Base32（RFC 4648）解码器，返回原始字节。
 
 ## 安装

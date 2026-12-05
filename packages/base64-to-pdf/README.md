@@ -1,5 +1,7 @@
 # @base64box/base64-to-pdf
 
+在线体验：[base64box.com/base64-to-pdf](https://base64box.com/base64-to-pdf/)
+
 把 Base64 或 PDF data URI 还原成可下载的 Blob。
 
 ## 安装

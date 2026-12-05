@@ -8,7 +8,7 @@
     "url": "git+https://github.com/yacuo/base64box.git",
     "directory": "packages/base64-converter"
   },
-  "homepage": "https://github.com/yacuo/base64box/tree/main/packages/base64-converter#readme",
+  "homepage": "https://base64box.com/base64-converter/",
   "bugs": {
     "url": "https://github.com/yacuo/base64box/issues"
   },
