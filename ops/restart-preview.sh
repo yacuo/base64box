@@ -105,4 +105,4 @@ if [ -z "$READY" ]; then
   exit 1
 fi
 
-echo "启动成功: ${URL}/?v=$(date +%s)"
+echo "启动成功: ${URL}/"
