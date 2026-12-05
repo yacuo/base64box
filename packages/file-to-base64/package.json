@@ -1,0 +1,48 @@
+{
+  "name": "@base64box/file-to-base64",
+  "version": "0.1.0",
+  "description": "Convert a browser File/Blob to Base64 or a data URI.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yacuo/base64box.git",
+    "directory": "packages/file-to-base64"
+  },
+  "homepage": "https://github.com/yacuo/base64box/tree/main/packages/file-to-base64#readme",
+  "bugs": {
+    "url": "https://github.com/yacuo/base64box/issues"
+  },
+  "author": "Base64Box",
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean",
+    "test": "tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "base64",
+    "file",
+    "blob",
+    "data-uri"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "@base64box/demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@base64box/base64-converter": "^0.1.0",
+    "@base64box/base64-decode": "^0.1.0",
+    "@base64box/base64-encode": "^0.1.0",
+    "@base64box/base64-to-image": "^0.1.0",
+    "@base64box/base64-to-pdf": "^0.1.0",
+    "@base64box/base64-to-text": "^0.1.0",
+    "@base64box/base32-decode": "^0.1.0",
+    "@base64box/base32-encode": "^0.1.0",
+    "@base64box/file-to-base64": "^0.1.0",
+    "@base64box/image-to-base64": "^0.1.0",
+    "@base64box/md5": "^0.1.0",
+    "@base64box/pdf-to-base64": "^0.1.0",
+    "@base64box/sha256": "^0.1.0",
+    "@base64box/text-to-base64": "^0.1.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.0.4",
+    "vite": "^7.2.2"
+  }
+}

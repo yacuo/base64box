@@ -1,0 +1,48 @@
+{
+  "name": "@base64box/base64-to-image",
+  "version": "0.1.0",
+  "description": "Turn Base64 or a data URI into a browser Blob and object URL.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yacuo/base64box.git",
+    "directory": "packages/base64-to-image"
+  },
+  "homepage": "https://github.com/yacuo/base64box/tree/main/packages/base64-to-image#readme",
+  "bugs": {
+    "url": "https://github.com/yacuo/base64box/issues"
+  },
+  "author": "Base64Box",
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean",
+    "test": "tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "base64",
+    "image",
+    "blob",
+    "data-uri"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}

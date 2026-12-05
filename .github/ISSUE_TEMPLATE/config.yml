@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全漏洞
+    url: https://github.com/yacuo/base64box/security/advisories/new
+    about: 请通过 GitHub 私密安全报告提交，不要公开 issue
+  - name: 文档
+    url: https://github.com/yacuo/base64box#readme
+    about: 先看看 README、docs 和各个包的说明
